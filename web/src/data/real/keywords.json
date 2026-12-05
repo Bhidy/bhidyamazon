@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-04T15:07:36.530119+00:00",
+  "scraped_at": "2026-12-05T15:55:01.240959+00:00",
   "source": "amazon_eg_autocomplete (completion.amazon.co.uk) + google_trends",
   "signal": "autocomplete_prominence_ordinal",
   "keywords": [

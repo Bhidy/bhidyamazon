@@ -1,31 +1,28 @@
 {
   "schema_version": 3,
-  "scraped_at": "2026-11-24T17:47:57.516974+00:00",
+  "scraped_at": "2026-12-05T15:39:41.776959+00:00",
   "categories": [
     "automotive",
     "electronics",
     "beauty",
-    "home",
     "fashion",
     "toys",
-    "grocery",
-    "baby",
-    "health"
+    "baby"
   ],
-  "product_count": 150,
-  "enriched": 5,
+  "product_count": 105,
+  "enriched": 7,
   "source": "amazon.eg via firecrawl",
   "health": {
-    "categories_ok": 9,
+    "categories_ok": 6,
     "categories_degraded": [],
     "min_title_fill": 100.0,
-    "total_products": 150,
-    "firecrawl_calls": 33,
+    "total_products": 105,
+    "firecrawl_calls": 30,
     "per_category": {
       "automotive": {
         "parsed_count": 30,
         "title_fill": 100.0,
-        "price_fill": 90.0,
+        "price_fill": 96.7,
         "rating_fill": 100.0,
         "reviews_fill": 100.0,
         "degraded": false
@@ -33,20 +30,12 @@
       "electronics": {
         "parsed_count": 15,
         "title_fill": 100.0,
-        "price_fill": 100.0,
+        "price_fill": 93.3,
         "rating_fill": 100.0,
         "reviews_fill": 100.0,
         "degraded": false
       },
       "beauty": {
-        "parsed_count": 15,
-        "title_fill": 100.0,
-        "price_fill": 86.7,
-        "rating_fill": 100.0,
-        "reviews_fill": 100.0,
-        "degraded": false
-      },
-      "home": {
         "parsed_count": 15,
         "title_fill": 100.0,
         "price_fill": 100.0,
@@ -65,15 +54,7 @@
       "toys": {
         "parsed_count": 15,
         "title_fill": 100.0,
-        "price_fill": 93.3,
-        "rating_fill": 100.0,
-        "reviews_fill": 100.0,
-        "degraded": false
-      },
-      "grocery": {
-        "parsed_count": 15,
-        "title_fill": 100.0,
-        "price_fill": 86.7,
+        "price_fill": 100.0,
         "rating_fill": 100.0,
         "reviews_fill": 100.0,
         "degraded": false
@@ -81,15 +62,7 @@
       "baby": {
         "parsed_count": 15,
         "title_fill": 100.0,
-        "price_fill": 93.3,
-        "rating_fill": 100.0,
-        "reviews_fill": 100.0,
-        "degraded": false
-      },
-      "health": {
-        "parsed_count": 15,
-        "title_fill": 100.0,
-        "price_fill": 93.3,
+        "price_fill": 100.0,
         "rating_fill": 100.0,
         "reviews_fill": 100.0,
         "degraded": false

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "scraped_at": "2026-11-24T17:47:57.516974+00:00",
+  "scraped_at": "2026-12-05T15:39:41.776959+00:00",
   "products": {
     "B09NRNLTZV": {
       "asin": "B09NRNLTZV",
@@ -9,11 +9,11 @@
       "price_egp": 59.0,
       "currency": "EGP",
       "rating": 3.0,
-      "reviews": 1824,
+      "reviews": 1881,
       "availability": "In Stock",
       "bsr": [
         {
-          "rank": 2,
+          "rank": 1,
           "category": "Automotive"
         },
         {
@@ -30,8 +30,41 @@
           "author": null,
           "date": "Reviewed in Egypt on 31 October 2026",
           "verified": true,
-          "helpful": 2,
+          "helpful": 6,
           "lang": "ar"
+        },
+        {
+          "review_id": "RCKF6ZO5OP4C",
+          "rating": 5.0,
+          "title": "ممتاز",
+          "body": "ممتاز",
+          "author": null,
+          "date": "Reviewed in Egypt on 26 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "RUO8MOLKP2W56",
+          "rating": 3.0,
+          "title": "جودة ضعيفة",
+          "body": "جودتها ضعيفة ورقيقة بصراحة بس تؤدي الغرض",
+          "author": null,
+          "date": "Reviewed in Egypt on 22 September 2026",
+          "verified": true,
+          "helpful": 7,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1TGTXXACKY8Y8",
+          "rating": 1.0,
+          "title": "Used ! Worst & wrong quality !! Wrong size !!",
+          "body": "Not microfiber.. Very bad quality cloth as if they were used before & washed !!!!! And the size is 20 x 30 cm not 35 x 40 cm Will Return for sure !!",
+          "author": null,
+          "date": "Reviewed in Egypt on 27 October 2026",
+          "verified": true,
+          "helpful": 5,
+          "lang": "en"
         },
         {
           "review_id": "RS6BIKVL94VTW",
@@ -45,70 +78,37 @@
           "lang": "ar"
         },
         {
-          "review_id": "R1TGTXXACKY8Y8",
-          "rating": 1.0,
-          "title": "Used ! Worst & wrong quality !! Wrong size !!",
-          "body": "Not microfiber.. Very bad quality cloth as if they were used before & washed !!!!! And the size is 20 x 30 cm not 35 x 40 cm Will Return for sure !!",
+          "review_id": "R1A0JIBCYQTWUJ",
+          "rating": 4.0,
+          "title": "خامة متوسطة",
+          "body": "خامة متوسطة",
           "author": null,
-          "date": "Reviewed in Egypt on 27 October 2026",
+          "date": "Reviewed in Egypt on 13 November 2026",
           "verified": true,
-          "helpful": 2,
-          "lang": "en"
+          "helpful": 0,
+          "lang": "ar"
         },
         {
-          "review_id": "R1ZM1FEUZV9DD5",
-          "rating": 5.0,
-          "title": "حلوين",
-          "body": "حلوين مش اول مرة اشتريهم",
+          "review_id": "R2CZQFQ45YQWPJ",
+          "rating": 1.0,
+          "title": "اسوء منتج من اسوء تاجر",
+          "body": "منتج سىء جدا جدا للأسف أن تجار أمازون بتستهبل جامد بيخش يحط صور من على النت لمنتج ويروح يجب أردا الخامات ويبعتها علشان يكسب اكتر أنا بقالى اسبوعين عامل ارتاجع للمنتج وحتى الآن الفلوس مرجعتش",
           "author": null,
-          "date": "Reviewed in Egypt on 5 November 2026",
+          "date": "Reviewed in Egypt on 25 November 2026",
           "verified": true,
           "helpful": 1,
           "lang": "ar"
         },
         {
-          "review_id": "RUO8MOLKP2W56",
-          "rating": 3.0,
-          "title": "جودة ضعيفة",
-          "body": "جودتها ضعيفة ورقيقة بصراحة بس تؤدي الغرض",
-          "author": null,
-          "date": "Reviewed in Egypt on 22 September 2026",
-          "verified": true,
-          "helpful": 4,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1ZOU4GVAR2DDD",
-          "rating": 4.0,
-          "title": "كويسين",
-          "body": "حلوين اوي وناعمين بس بيوبرو شوية علازاز",
-          "author": null,
-          "date": "Reviewed in Egypt on 7 June 2026",
-          "verified": true,
-          "helpful": 3,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R3PAGXSMFSVPON",
+          "review_id": "R2V8C7G0ACIM29",
           "rating": 2.0,
-          "title": "Bad quality",
-          "body": "Bad quality",
+          "title": "للاسف وصف مضلل للخامة والالوان",
+          "body": "الالوان مختلفة تماما. الخامة لا تمت للمايكروفايبر بصلة بل هى بشكير خفيف",
           "author": null,
-          "date": "Reviewed in Egypt on 30 October 2026",
+          "date": "Reviewed in Egypt on 22 August 2026",
           "verified": true,
-          "helpful": 2,
-          "lang": "en"
-        },
-        {
-          "review_id": "R3EK14RTG8H9FV",
-          "rating": 1.0,
-          "title": "Horrible quality!",
-          "body": "Horrible quality! Very bad materials and even the sewing is horrible! Thin and see-through, not thick at all. Binding is bad quality and very stiff. I will never buy again.. I may even return these.. so bad.",
-          "author": null,
-          "date": "Reviewed in Egypt on 14 October 2026",
-          "verified": true,
-          "helpful": 2,
-          "lang": "en"
+          "helpful": 6,
+          "lang": "ar"
         }
       ],
       "material": "Mixed Materials",
@@ -127,14 +127,136 @@
       "feature_bullet_count": 4,
       "offer_count": 8
     },
+    "B096L5ZB2L": {
+      "asin": "B096L5ZB2L",
+      "title": "Water For Glass Wipers 2 Liter",
+      "brand": "Offine Auto",
+      "price_egp": 47.0,
+      "currency": "EGP",
+      "rating": 4.2,
+      "reviews": 1098,
+      "availability": "In Stock",
+      "bsr": [
+        {
+          "rank": 2,
+          "category": "Automotive"
+        },
+        {
+          "rank": 1,
+          "category": "Automotive Window Care"
+        }
+      ],
+      "reviews_list": [
+        {
+          "review_id": "R3TJ9DWFXE7ZWA",
+          "rating": 5.0,
+          "title": "فعلاً ممتاز",
+          "body": "جميل جدا متخففوش باي مياه خالص و هو كميته على قد تانك المياه ومش بيسيب اي علامات او جير على القزاز و بينشف بسرعه جدا ممتاز و على سعره كمان كنت جايبه بحوالي ٥٥ جنيه او ٥٠",
+          "author": null,
+          "date": "Reviewed in Egypt on 20 May 2026",
+          "verified": true,
+          "helpful": 8,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R52TM4OD717OT",
+          "rating": 4.0,
+          "title": "منتج مطابق",
+          "body": "ممتاز",
+          "author": null,
+          "date": "Reviewed in Egypt on 14 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1CCUOEIC29MR4",
+          "rating": 5.0,
+          "title": "تحفة",
+          "body": "تحفففففة بينضف حلو قوووي",
+          "author": null,
+          "date": "Reviewed in Egypt on 17 November 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "ROHLZQG3ZFR2X",
+          "rating": 3.0,
+          "title": "غير راضي هذه المرة",
+          "body": "العبوة الغطاء جه عليه لزقة و لقيتها الكيس كله  معرف مايه ومنشع",
+          "author": null,
+          "date": "Reviewed in Egypt on 30 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "RL9PWXBPO4PDD",
+          "rating": 5.0,
+          "title": "حلوه",
+          "body": "عرض كويس ب 26 جنيه افضل من الأنواع الأخري",
+          "author": null,
+          "date": "Reviewed in Egypt on 18 November 2026",
+          "verified": true,
+          "helpful": 3,
+          "lang": "ar"
+        },
+        {
+          "review_id": "RGMO0DLN0SYO",
+          "rating": 5.0,
+          "title": "حلو",
+          "body": "كويس",
+          "author": null,
+          "date": "Reviewed in Egypt on 17 November 2026",
+          "verified": true,
+          "helpful": 2,
+          "lang": "ar"
+        },
+        {
+          "review_id": "RF7W86OA93CVE",
+          "rating": 4.0,
+          "title": "جيد",
+          "body": "جيد",
+          "author": null,
+          "date": "Reviewed in Egypt on 13 November 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1BCOANCOJ834H",
+          "rating": 1.0,
+          "title": "المياه بها شوائب وعكارة والمفترض انها لمساحات السيارة",
+          "body": "المياه جودة رديئه للغاية وبها شوائب وعكارة قد تسد فتحات رشاشات مساحات السيارة لا انصح بشرائها اطلاقا",
+          "author": null,
+          "date": "Reviewed in Egypt on 3 November 2026",
+          "verified": true,
+          "helpful": 6,
+          "lang": "ar"
+        }
+      ],
+      "material": "Non-Toxic",
+      "manufacturer": "Offine Auto",
+      "color": null,
+      "number_of_items": 1,
+      "item_weight_raw": "1.8 Kilograms",
+      "item_weight_kg": 1.8,
+      "item_dims_raw": null,
+      "item_dims_cm": null,
+      "image_count": 4,
+      "feature_bullet_count": 4,
+      "offer_count": null,
+      "offers": []
+    },
     "B0CXPDG6KV": {
       "asin": "B0CXPDG6KV",
       "title": "Amrules 2PCS Car Interior Detailing Brush, Auto Car Detailing Brush Dusting Brush, Soft Bristles Car Interior Cleaning Tool for Dashboard Interior, Exterior, Skylight, Leather, Dust Brush Without Cap",
       "brand": "Amrules",
-      "price_egp": 35.0,
+      "price_egp": 42.69,
       "currency": "EGP",
-      "rating": 3.3,
-      "reviews": 1925,
+      "rating": 3.4,
+      "reviews": 1965,
       "availability": "In Stock",
       "bsr": [
         {
@@ -148,26 +270,26 @@
       ],
       "reviews_list": [
         {
-          "review_id": "R3V708I6WB1AOW",
+          "review_id": "R2MM8BUK9ND9K",
           "rating": 5.0,
-          "title": "حلوة ومعها جراب يحفظها بعد الاستخدام",
-          "body": "حلوة جدآ وعملية في الأماكن الصغيرة والضيقة وخصوصاً للعربية",
+          "title": "صغيرين",
+          "body": "ممتاز بس عيبهم انهم صغيرين",
           "author": null,
-          "date": "Reviewed in Egypt on 11 November 2026",
+          "date": "Reviewed in Egypt on 22 November 2026",
           "verified": true,
-          "helpful": 1,
+          "helpful": 0,
           "lang": "ar"
         },
         {
-          "review_id": "R2W891QM1CHHI3",
+          "review_id": "R1R0ANAO6ZH3DF",
           "rating": 1.0,
-          "title": "Misleading description",
-          "body": "Misleading description \"cheating\", only one (1) brush was sent. And not as shown in the picture, dose not come with a cover.  The brush is ok although it's very small.",
+          "title": "عاديه",
+          "body": "صغيره جدا ومش زي الفيديو والصور في الشعر بتاعها علي  الحقيقه اخف كتير من الصوره و متستهالش ٥ج للفرش",
           "author": null,
-          "date": "Reviewed in Egypt on 26 October 2026",
+          "date": "Reviewed in Egypt on 16 November 2026",
           "verified": true,
-          "helpful": 0,
-          "lang": "en"
+          "helpful": 1,
+          "lang": "ar"
         },
         {
           "review_id": "R2JSV07L3SVAOY",
@@ -177,7 +299,7 @@
           "author": null,
           "date": "Reviewed in Egypt on 19 September 2026",
           "verified": true,
-          "helpful": 1,
+          "helpful": 3,
           "lang": "ar"
         },
         {
@@ -192,45 +314,45 @@
           "lang": "ar"
         },
         {
-          "review_id": "R28OCXXTZ4ZB6Z",
+          "review_id": "R2L5YDTTOI27X4",
           "rating": 5.0,
-          "title": "ممتاز",
-          "body": "ممتاز و عملي لتنظيف الأماكن الضيقة في السيارة",
+          "title": "فرشاه",
+          "body": "جميله عمليه بس هي جحمها صغير قد المكعب ناعمه جدا وصلت بجراب",
           "author": null,
-          "date": "Reviewed in Egypt on 4 November 2026",
+          "date": "Reviewed in Egypt on 25 November 2026",
           "verified": true,
           "helpful": 0,
           "lang": "ar"
         },
         {
-          "review_id": "RX322K3OTOP4V",
-          "rating": 2.0,
-          "title": "غير مفيد",
-          "body": "مش عمليه خالص",
+          "review_id": "R3V708I6WB1AOW",
+          "rating": 5.0,
+          "title": "حلوة ومعها جراب يحفظها بعد الاستخدام",
+          "body": "حلوة جدآ وعملية في الأماكن الصغيرة والضيقة وخصوصاً للعربية",
           "author": null,
-          "date": "Reviewed in Egypt on 16 November 2026",
+          "date": "Reviewed in Egypt on 11 November 2026",
           "verified": true,
-          "helpful": 0,
+          "helpful": 1,
           "lang": "ar"
         },
         {
-          "review_id": "R1R0ANAO6ZH3DF",
+          "review_id": "R1MUUB6JZBAZ95",
           "rating": 1.0,
-          "title": "عاديه",
-          "body": "صغيره جدا ومش زي الفيديو والصور في الشعر بتاعها علي  الحقيقه اخف كتير من الصوره و متستهالش ٥ج للفرش",
+          "title": "لا أنصح به نهائيا",
+          "body": "أولا مكتوب إنهم قطعتين وصلت واحدة فقط ثانيا حجمها صغير جدا جدا في طول ولاعة مثلا .. لا أنصح بشرائه",
           "author": null,
-          "date": "Reviewed in Egypt on 16 November 2026",
+          "date": "Reviewed in Egypt on 28 September 2026",
           "verified": true,
-          "helpful": 0,
+          "helpful": 1,
           "lang": "ar"
         },
         {
-          "review_id": "R1YRRPEQTY1IG6",
-          "rating": 5.0,
-          "title": "جميله جدا وعمليه",
-          "body": "جميله جدا جيباها علشان انضف مكنه التريكو وتبلوه العبيه ممتازه",
+          "review_id": "R1P6VM7DD9GZDD",
+          "rating": 2.0,
+          "title": "يفتقد الغطاء البلاستيك كما في الصورة",
+          "body": "الفرشاة جميلة و لكن تم الاستلام بدون الغطاء البلاستيك، المنتج لايطاق الصورة في هذه النقطة",
           "author": null,
-          "date": "Reviewed in Egypt on 13 November 2026",
+          "date": "Reviewed in Egypt on 30 November 2026",
           "verified": true,
           "helpful": 0,
           "lang": "ar"
@@ -250,7 +372,7 @@
       },
       "image_count": 7,
       "feature_bullet_count": 6,
-      "offer_count": 14
+      "offer_count": 10
     },
     "B0DMF1DHF3": {
       "asin": "B0DMF1DHF3",
@@ -258,12 +380,12 @@
       "brand": "SELLERFLOR",
       "price_egp": 28.0,
       "currency": "EGP",
-      "rating": 2.8,
-      "reviews": 373,
+      "rating": 2.9,
+      "reviews": 378,
       "availability": "In Stock",
       "bsr": [
         {
-          "rank": 5,
+          "rank": 7,
           "category": "Automotive"
         },
         {
@@ -273,12 +395,12 @@
       ],
       "reviews_list": [
         {
-          "review_id": "R9XN5XI0S5YH1",
+          "review_id": "R2PWBCG3UHUZXU",
           "rating": 1.0,
-          "title": "سيئ جدا",
-          "body": "سيئ جدا ملهوش اى لازمه لا انصح بشراءه",
+          "title": "سيئه",
+          "body": "سيئه للغايه لا انصح بشرائها",
           "author": null,
-          "date": "Reviewed in Egypt on 12 November 2026",
+          "date": "Reviewed in Egypt on 18 November 2026",
           "verified": true,
           "helpful": 0,
           "lang": "ar"
@@ -291,7 +413,7 @@
           "author": null,
           "date": "Reviewed in Egypt on 20 October 2026",
           "verified": true,
-          "helpful": 0,
+          "helpful": 1,
           "lang": "ar"
         },
         {
@@ -306,14 +428,25 @@
           "lang": "ar"
         },
         {
-          "review_id": "R3C4I5RPIRW0IX",
+          "review_id": "R37700XHNMHP08",
           "rating": 1.0,
-          "title": "سئ جدا",
-          "body": "سئ جدا كنت ولا يوجد بها سائل داخلى",
+          "title": "منتج سيء جدا",
+          "body": "منتج سيء للغاية ومبيعملش حاجة وجاي بايظ وبينقط وبوظ الكرتونه",
           "author": null,
-          "date": "Reviewed in Egypt on 1 November 2026",
+          "date": "Reviewed in Egypt on 21 November 2026",
           "verified": true,
           "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1X2SCRSF2JOAK",
+          "rating": 5.0,
+          "title": "تمام",
+          "body": "اوك",
+          "author": null,
+          "date": "Reviewed in Egypt on 4 October 2026",
+          "verified": true,
+          "helpful": 0,
           "lang": "ar"
         },
         {
@@ -328,17 +461,6 @@
           "lang": "ar"
         },
         {
-          "review_id": "RXKJP07BEGVFV",
-          "rating": 5.0,
-          "title": "ليس لها اي فائده",
-          "body": "ولا لها اي فايده عباره عن ميه زالمسكله انها اسفنجه زي ملمع الاحذيه لاتخرج الا القليل بالعافيه",
-          "author": null,
-          "date": "Reviewed in Egypt on 4 April 2026",
-          "verified": true,
-          "helpful": 6,
-          "lang": "ar"
-        },
-        {
           "review_id": "R1KG50C7OTUJQ4",
           "rating": 4.0,
           "title": "تحت التجربه",
@@ -350,14 +472,14 @@
           "lang": "ar"
         },
         {
-          "review_id": "R2PWBCG3UHUZXU",
-          "rating": 1.0,
-          "title": "سيئه",
-          "body": "سيئه للغايه لا انصح بشرائها",
+          "review_id": "R3SFR6FRGFDVA0",
+          "rating": 3.0,
+          "title": "معقوله",
+          "body": "فتحها و قفلها صعب مش سلس يجب استخدام فوطه بعدها او مساحه زجاج لا تستخدم لوحدها فقط يوجد بداخلها سائل وتضغط عليها تنزل السائل وتبل المكان يجب التنشيف بعدها",
           "author": null,
-          "date": "Reviewed in Egypt on 18 November 2026",
+          "date": "Reviewed in Egypt on 25 March 2026",
           "verified": true,
-          "helpful": 0,
+          "helpful": 4,
           "lang": "ar"
         }
       ],
@@ -371,90 +493,39 @@
       "item_dims_cm": null,
       "image_count": 7,
       "feature_bullet_count": 5,
-      "offer_count": 9,
-      "offers": [
-        {
-          "seller_name": "Amazon",
-          "seller_id": null,
-          "price_egp": 28.0,
-          "fba": false,
-          "condition": "New",
-          "is_buybox": true
-        },
-        {
-          "seller_name": "Trend Tread",
-          "seller_id": "A9ORPEJMIR6HR",
-          "price_egp": 44.0,
-          "fba": true,
-          "condition": "New",
-          "is_buybox": false
-        },
-        {
-          "seller_name": "PrimeHubb",
-          "seller_id": "ALHOX5C4ZV3KA",
-          "price_egp": 44.0,
-          "fba": true,
-          "condition": "New",
-          "is_buybox": false
-        },
-        {
-          "seller_name": "TRX Store EG",
-          "seller_id": "A3USZ6ECH4YNN0",
-          "price_egp": 46.0,
-          "fba": true,
-          "condition": "New",
-          "is_buybox": false
-        },
-        {
-          "seller_name": "GamilaStore1",
-          "seller_id": "A3NEB5CXJGEPL2",
-          "price_egp": 59.0,
-          "fba": true,
-          "condition": "New",
-          "is_buybox": false
-        },
-        {
-          "seller_name": "Es-ho",
-          "seller_id": "APU3P1PNBYDUN",
-          "price_egp": 73.0,
-          "fba": true,
-          "condition": "New",
-          "is_buybox": false
-        },
-        {
-          "seller_name": "Joker-99",
-          "seller_id": "A28H7B2UO84588",
-          "price_egp": 74.0,
-          "fba": true,
-          "condition": "New",
-          "is_buybox": false
-        },
-        {
-          "seller_name": "أنـــــــوش - Popa",
-          "seller_id": "A2H1T6CYMHBDO5",
-          "price_egp": 77.0,
-          "fba": true,
-          "condition": "New",
-          "is_buybox": false
-        },
-        {
-          "seller_name": "Amazon Now",
-          "seller_id": "A31TYDXOWA7X1E",
-          "price_egp": 29.4,
-          "fba": false,
-          "condition": "New",
-          "is_buybox": false
-        }
-      ]
+      "offer_count": 8
+    },
+    "B0H8LNT7J9": {
+      "asin": "B0H8LNT7J9",
+      "title": "Di Pelle™ Car Trunk Organizer 48L, Heavy Duty Oxford Fabric Boot Storage Bag with Velcro Lid, 4 Outer Pockets, Collapsible, Anti-Slip Straps, Carry Handles,(Black, M)",
+      "brand": "Dipelle",
+      "price_egp": 473.0,
+      "currency": "EGP",
+      "rating": 4.6,
+      "reviews": 46,
+      "availability": "In Stock",
+      "bsr": [],
+      "reviews_list": [],
+      "material": null,
+      "manufacturer": null,
+      "color": null,
+      "number_of_items": null,
+      "item_weight_raw": null,
+      "item_weight_kg": null,
+      "item_dims_raw": null,
+      "item_dims_cm": null,
+      "image_count": 7,
+      "feature_bullet_count": 10,
+      "offer_count": 2
     },
     "B0DH8JZ2Z4": {
       "asin": "B0DH8JZ2Z4",
       "title": "Anker USB-C to USB-C 2.0 cable (3ft/0.9m), High Durability Type C Braided Charging Cable Compatible with All Android Devices And More, Black, 18 Months Warranty",
       "brand": "Anker",
-      "price_egp": 149.0,
+      "price_egp": 221.51,
       "currency": "EGP",
       "rating": 4.5,
-      "reviews": 950,
+      "reviews": 1003,
       "availability": "In Stock",
       "bsr": [
         {
@@ -468,6 +539,28 @@
       ],
       "reviews_list": [
         {
+          "review_id": "RNI7GY94VNZD4",
+          "rating": 5.0,
+          "title": "المنتج اصلي",
+          "body": "ممتاز جدا واصلي شكرا امازون",
+          "author": null,
+          "date": "Reviewed in Egypt on 2 December 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R65UWA8U1B1LC",
+          "rating": 5.0,
+          "title": "منتج أصلي الحمد لله",
+          "body": "اصلية بضمان الوكيل شركة اتصال",
+          "author": null,
+          "date": "Reviewed in Egypt on 1 December 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
           "review_id": "R1SUO8E0AAXA23",
           "rating": 5.0,
           "title": "جامد",
@@ -476,6 +569,28 @@
           "date": "Reviewed in Egypt on 19 November 2026",
           "verified": true,
           "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1VFHEJS83MBRE",
+          "rating": 4.0,
+          "title": "حلو",
+          "body": "خامه محترمه",
+          "author": null,
+          "date": "Reviewed in Egypt on 1 December 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R32OBCXHPA8ULT",
+          "rating": 5.0,
+          "title": "غنى عن التعريف",
+          "body": "سلك أصلى بضمان اتصال طبعا ممتاز ولا كلمة طوله نوعا ما قصير 90 سم شغال تمام نقل داتا و شحن سريع الملحوظة الوحيدة ان فى الصور مكتوب ان هو 100 وات لكن هو 60 وات بس",
+          "author": null,
+          "date": "Reviewed in Egypt on 1 December 2026",
+          "verified": true,
+          "helpful": 0,
           "lang": "ar"
         },
         {
@@ -490,6 +605,17 @@
           "lang": "ar"
         },
         {
+          "review_id": "R2409IT4C4PDWZ",
+          "rating": 5.0,
+          "title": "ممتاز",
+          "body": "ممتاز",
+          "author": null,
+          "date": "Reviewed in Egypt on 2 December 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
           "review_id": "R3LTUOFR2VRE7O",
           "rating": 5.0,
           "title": "ممتاز",
@@ -499,83 +625,28 @@
           "verified": true,
           "helpful": 0,
           "lang": "ar"
-        },
-        {
-          "review_id": "R1S0PX3EUSRW9E",
-          "rating": 4.0,
-          "title": "عمره الافتراضي سنة",
-          "body": "اشتريته من سنة بالظبط وهشتريه تاني دلوقتي منتج كويس جودته عالية ولكن بعد حوالي 10 شهور استخدام يومي بدأ يقطع بالذات لو بشحن من باور بنك ولما بغير الوصلة مبيكونش فيه مشكلة وعشان كدا هجيب غيره بشكل عام راضية عن المنتج ولكن بالنسبالي عمره الافتراضي سنة",
-          "author": null,
-          "date": "Reviewed in Egypt on 30 August 2026",
-          "verified": true,
-          "helpful": 6,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R11XPYV2DQLL68",
-          "rating": 5.0,
-          "title": "انصح به",
-          "body": "سعر مقابل جودة",
-          "author": null,
-          "date": "Reviewed in Egypt on 25 October 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R3OF7SRTL9VB49",
-          "rating": 5.0,
-          "title": "المنتج أصلى",
-          "body": "جيد جدا",
-          "author": null,
-          "date": "Reviewed in Egypt on 12 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1IW8U2Z5PH7N7",
-          "rating": 5.0,
-          "title": "ممتاز",
-          "body": "ممتازه",
-          "author": null,
-          "date": "Reviewed in Egypt on 8 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R27OUFJO53OHYI",
-          "rating": 3.0,
-          "title": "It does not support super fast charging 2.0 for samsung",
-          "body": "It does not support super fast charging 2.0 for samsung",
-          "author": null,
-          "date": "Reviewed in Egypt on 10 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "en"
         }
       ],
       "material": "Nylon",
       "manufacturer": "Anker",
       "color": "Black",
       "number_of_items": 1,
-      "item_weight_raw": "10 Grams",
-      "item_weight_kg": 0.01,
+      "item_weight_raw": "23.7 Grams",
+      "item_weight_kg": 0.0237,
       "item_dims_raw": null,
       "item_dims_cm": null,
       "image_count": 6,
       "feature_bullet_count": 3,
-      "offer_count": 9
+      "offer_count": 7
     },
-    "B07MVV66DH": {
-      "asin": "B07MVV66DH",
-      "title": "Garnier Skin Active Fast Bright Face Wash With Vitamin C And Lemon - 100Ml",
-      "brand": "Garnier",
-      "price_egp": 90.48,
+    "B0DC5F7P3N": {
+      "asin": "B0DC5F7P3N",
+      "title": "Capixy Lashes Treatment Serum 10Ml",
+      "brand": "Capixy",
+      "price_egp": 275.0,
       "currency": "EGP",
       "rating": 4.2,
-      "reviews": 3969,
+      "reviews": 827,
       "availability": "In Stock",
       "bsr": [
         {
@@ -584,114 +655,114 @@
         },
         {
           "rank": 1,
-          "category": "Face Wash"
+          "category": "Eyelash Treatments"
         }
       ],
       "reviews_list": [
         {
-          "review_id": "R21FQZZU2CVIH5",
+          "review_id": "R3FUFYJ629ZGIH",
           "rating": 5.0,
-          "title": "جميل جدا",
-          "body": "جارنيه ممتاز الاول كنة بشتري الماسك بس دا زي الماسك واحسن كمان",
+          "title": "Great",
+          "body": "Actually works and grew my lashes after a month.",
           "author": null,
-          "date": "Reviewed in Egypt on 23 April 2026",
-          "verified": true,
-          "helpful": 2,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R3IXYIQJMXAH7J",
-          "rating": 5.0,
-          "title": "الزقازيق",
-          "body": "حلو بجد",
-          "author": null,
-          "date": "Reviewed in Egypt on 24 October 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1I9SJ4FWW6VAN",
-          "rating": 4.0,
-          "title": "جارنية غسول وجه",
-          "body": "ممتاز كريمي ويفتح الوجه",
-          "author": null,
-          "date": "Reviewed in Egypt on 10 October 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R2JPNWYYFYDD3W",
-          "rating": 5.0,
-          "title": "ابو حماد",
-          "body": "حلووووو",
-          "author": null,
-          "date": "Reviewed in Egypt on 24 October 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R2U4C1T9JW3GM3",
-          "rating": 3.0,
-          "title": "Good facial cleanser but doesn't brighten",
-          "body": "بينظف حلو وبيدي نضارة لحظية بس. مش بيفتح ومادة الفايتميين سي اللي فيه مش قوية. هو كغسول بينظف حلو",
-          "author": null,
-          "date": "Reviewed in Egypt on 13 May 2026",
-          "verified": true,
-          "helpful": 2,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1YAM5QJ1A2DUO",
-          "rating": 5.0,
-          "title": "شكرا التاجر",
-          "body": "سعر كويس نرجو الافضل دائما",
-          "author": null,
-          "date": "Reviewed in Egypt on 19 October 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "RJW0Q1YGYXYKH",
-          "rating": 1.0,
-          "title": "مش",
-          "body": "طلع صغير جدا",
-          "author": null,
-          "date": "Reviewed in Egypt on 11 October 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R3QEIOX712EQC7",
-          "rating": 5.0,
-          "title": "Good",
-          "body": "Good",
-          "author": null,
-          "date": "Reviewed in Egypt on 23 June 2026",
+          "date": "Reviewed in Egypt on 16 November 2026",
           "verified": true,
           "helpful": 1,
           "lang": "en"
+        },
+        {
+          "review_id": "R1HFZRLU0MH07S",
+          "rating": 5.0,
+          "title": "منتج اصلي",
+          "body": "منتج اصلي وجارى التجربة",
+          "author": null,
+          "date": "Reviewed in Egypt on 15 November 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1QNI1PLEVTN8C",
+          "rating": 4.0,
+          "title": ".",
+          "body": "حلو جدا وبيملي فراغات الحواجب",
+          "author": null,
+          "date": "Reviewed in Egypt on 21 November 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1I4PZHLDMSEFQ",
+          "rating": 5.0,
+          "title": "اصلي",
+          "body": "شغاله",
+          "author": null,
+          "date": "Reviewed in Egypt on 30 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1W4CW143YNGYN",
+          "rating": 3.0,
+          "title": "Not very effective",
+          "body": "Not effective for either the brows or the lashes. Nothing is growing or getting stronger.",
+          "author": null,
+          "date": "Reviewed in Egypt on 11 October 2026",
+          "verified": true,
+          "helpful": 5,
+          "lang": "en"
+        },
+        {
+          "review_id": "R1P9G04AWXADA6",
+          "rating": 5.0,
+          "title": "جميله انصح بالتجربه",
+          "body": "بقالي اسبوع بستعمله وحاسه فيه فرق",
+          "author": null,
+          "date": "Reviewed in Egypt on 16 October 2026",
+          "verified": true,
+          "helpful": 3,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R3I238P0QMX17T",
+          "rating": 5.0,
+          "title": "كويس",
+          "body": "لسه معرفش النتيجه بس المنتج اصلي",
+          "author": null,
+          "date": "Reviewed in Egypt on 20 November 2026",
+          "verified": true,
+          "helpful": 2,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R28TMNVII4PBJP",
+          "rating": 1.0,
+          "title": "حرفيا زيرو تأثير مبيعملش اي حاجه غير أن بيسبب تهيج لجفن العين",
+          "body": "زفت",
+          "author": null,
+          "date": "Reviewed in Egypt on 5 October 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
         }
       ],
-      "material": "Natural",
-      "manufacturer": "Garnier",
-      "color": "Vitamin C",
+      "material": "Prostaglandin-Free: (Does NOT cause eyelid darkening or change iris color). Paraben-Free. Sulfate-Free. Synthetic Fragrance-Free. Cruelty-Free.",
+      "manufacturer": "Majestic biopharma",
+      "color": "Multicolor",
       "number_of_items": 1,
-      "item_weight_raw": "100 Grams",
-      "item_weight_kg": 0.1,
-      "item_dims_raw": "48 x 166 x 72 millimeters",
+      "item_weight_raw": "10 Grams",
+      "item_weight_kg": 0.01,
+      "item_dims_raw": "50 x 100 x 50 millimeters",
       "item_dims_cm": {
-        "l": 4.8,
-        "w": 16.6,
-        "h": 7.2
+        "l": 5.0,
+        "w": 10.0,
+        "h": 5.0
       },
-      "image_count": 2,
-      "feature_bullet_count": 5,
-      "offer_count": 12
+      "image_count": 1,
+      "feature_bullet_count": 3,
+      "offer_count": 22
     }
   }
 }
