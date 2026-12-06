@@ -1,523 +1,7 @@
 {
   "schema_version": 3,
-  "scraped_at": "2026-12-05T15:39:41.776959+00:00",
+  "scraped_at": "2026-12-06T15:41:33.118108+00:00",
   "products": {
-    "B09NRNLTZV": {
-      "asin": "B09NRNLTZV",
-      "title": "Micro fiber towel - 4 pieces, 35cmx40cm",
-      "brand": "Spaceshoop",
-      "price_egp": 59.0,
-      "currency": "EGP",
-      "rating": 3.0,
-      "reviews": 1881,
-      "availability": "In Stock",
-      "bsr": [
-        {
-          "rank": 1,
-          "category": "Automotive"
-        },
-        {
-          "rank": 1,
-          "category": "Exterior Car Care Microfiber Cloths"
-        }
-      ],
-      "reviews_list": [
-        {
-          "review_id": "R2EDD4XV6DI8X3",
-          "rating": 1.0,
-          "title": "منتج سيئ و ردئ جدًا و غير مطابق للمواصفات",
-          "body": "سيئ جدًا و حجم الفوطة صغير جدًا و ليس كما مكتوب عن المنتج و خفيفة و رديئة جدًا",
-          "author": null,
-          "date": "Reviewed in Egypt on 31 October 2026",
-          "verified": true,
-          "helpful": 6,
-          "lang": "ar"
-        },
-        {
-          "review_id": "RCKF6ZO5OP4C",
-          "rating": 5.0,
-          "title": "ممتاز",
-          "body": "ممتاز",
-          "author": null,
-          "date": "Reviewed in Egypt on 26 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "RUO8MOLKP2W56",
-          "rating": 3.0,
-          "title": "جودة ضعيفة",
-          "body": "جودتها ضعيفة ورقيقة بصراحة بس تؤدي الغرض",
-          "author": null,
-          "date": "Reviewed in Egypt on 22 September 2026",
-          "verified": true,
-          "helpful": 7,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1TGTXXACKY8Y8",
-          "rating": 1.0,
-          "title": "Used ! Worst & wrong quality !! Wrong size !!",
-          "body": "Not microfiber.. Very bad quality cloth as if they were used before & washed !!!!! And the size is 20 x 30 cm not 35 x 40 cm Will Return for sure !!",
-          "author": null,
-          "date": "Reviewed in Egypt on 27 October 2026",
-          "verified": true,
-          "helpful": 5,
-          "lang": "en"
-        },
-        {
-          "review_id": "RS6BIKVL94VTW",
-          "rating": 5.0,
-          "title": "ممتاز",
-          "body": "ممتاز",
-          "author": null,
-          "date": "Reviewed in Egypt on 10 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1A0JIBCYQTWUJ",
-          "rating": 4.0,
-          "title": "خامة متوسطة",
-          "body": "خامة متوسطة",
-          "author": null,
-          "date": "Reviewed in Egypt on 13 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R2CZQFQ45YQWPJ",
-          "rating": 1.0,
-          "title": "اسوء منتج من اسوء تاجر",
-          "body": "منتج سىء جدا جدا للأسف أن تجار أمازون بتستهبل جامد بيخش يحط صور من على النت لمنتج ويروح يجب أردا الخامات ويبعتها علشان يكسب اكتر أنا بقالى اسبوعين عامل ارتاجع للمنتج وحتى الآن الفلوس مرجعتش",
-          "author": null,
-          "date": "Reviewed in Egypt on 25 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R2V8C7G0ACIM29",
-          "rating": 2.0,
-          "title": "للاسف وصف مضلل للخامة والالوان",
-          "body": "الالوان مختلفة تماما. الخامة لا تمت للمايكروفايبر بصلة بل هى بشكير خفيف",
-          "author": null,
-          "date": "Reviewed in Egypt on 22 August 2026",
-          "verified": true,
-          "helpful": 6,
-          "lang": "ar"
-        }
-      ],
-      "material": "Mixed Materials",
-      "manufacturer": "Portal",
-      "color": "Assorted colors",
-      "number_of_items": 4,
-      "item_weight_raw": "80 Grams",
-      "item_weight_kg": 0.08,
-      "item_dims_raw": "40L x 35W centimeters",
-      "item_dims_cm": {
-        "l": 40.0,
-        "w": 35.0,
-        "h": 0.0
-      },
-      "image_count": 5,
-      "feature_bullet_count": 4,
-      "offer_count": 8
-    },
-    "B096L5ZB2L": {
-      "asin": "B096L5ZB2L",
-      "title": "Water For Glass Wipers 2 Liter",
-      "brand": "Offine Auto",
-      "price_egp": 47.0,
-      "currency": "EGP",
-      "rating": 4.2,
-      "reviews": 1098,
-      "availability": "In Stock",
-      "bsr": [
-        {
-          "rank": 2,
-          "category": "Automotive"
-        },
-        {
-          "rank": 1,
-          "category": "Automotive Window Care"
-        }
-      ],
-      "reviews_list": [
-        {
-          "review_id": "R3TJ9DWFXE7ZWA",
-          "rating": 5.0,
-          "title": "فعلاً ممتاز",
-          "body": "جميل جدا متخففوش باي مياه خالص و هو كميته على قد تانك المياه ومش بيسيب اي علامات او جير على القزاز و بينشف بسرعه جدا ممتاز و على سعره كمان كنت جايبه بحوالي ٥٥ جنيه او ٥٠",
-          "author": null,
-          "date": "Reviewed in Egypt on 20 May 2026",
-          "verified": true,
-          "helpful": 8,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R52TM4OD717OT",
-          "rating": 4.0,
-          "title": "منتج مطابق",
-          "body": "ممتاز",
-          "author": null,
-          "date": "Reviewed in Egypt on 14 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1CCUOEIC29MR4",
-          "rating": 5.0,
-          "title": "تحفة",
-          "body": "تحفففففة بينضف حلو قوووي",
-          "author": null,
-          "date": "Reviewed in Egypt on 17 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "ROHLZQG3ZFR2X",
-          "rating": 3.0,
-          "title": "غير راضي هذه المرة",
-          "body": "العبوة الغطاء جه عليه لزقة و لقيتها الكيس كله  معرف مايه ومنشع",
-          "author": null,
-          "date": "Reviewed in Egypt on 30 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "RL9PWXBPO4PDD",
-          "rating": 5.0,
-          "title": "حلوه",
-          "body": "عرض كويس ب 26 جنيه افضل من الأنواع الأخري",
-          "author": null,
-          "date": "Reviewed in Egypt on 18 November 2026",
-          "verified": true,
-          "helpful": 3,
-          "lang": "ar"
-        },
-        {
-          "review_id": "RGMO0DLN0SYO",
-          "rating": 5.0,
-          "title": "حلو",
-          "body": "كويس",
-          "author": null,
-          "date": "Reviewed in Egypt on 17 November 2026",
-          "verified": true,
-          "helpful": 2,
-          "lang": "ar"
-        },
-        {
-          "review_id": "RF7W86OA93CVE",
-          "rating": 4.0,
-          "title": "جيد",
-          "body": "جيد",
-          "author": null,
-          "date": "Reviewed in Egypt on 13 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1BCOANCOJ834H",
-          "rating": 1.0,
-          "title": "المياه بها شوائب وعكارة والمفترض انها لمساحات السيارة",
-          "body": "المياه جودة رديئه للغاية وبها شوائب وعكارة قد تسد فتحات رشاشات مساحات السيارة لا انصح بشرائها اطلاقا",
-          "author": null,
-          "date": "Reviewed in Egypt on 3 November 2026",
-          "verified": true,
-          "helpful": 6,
-          "lang": "ar"
-        }
-      ],
-      "material": "Non-Toxic",
-      "manufacturer": "Offine Auto",
-      "color": null,
-      "number_of_items": 1,
-      "item_weight_raw": "1.8 Kilograms",
-      "item_weight_kg": 1.8,
-      "item_dims_raw": null,
-      "item_dims_cm": null,
-      "image_count": 4,
-      "feature_bullet_count": 4,
-      "offer_count": null,
-      "offers": []
-    },
-    "B0CXPDG6KV": {
-      "asin": "B0CXPDG6KV",
-      "title": "Amrules 2PCS Car Interior Detailing Brush, Auto Car Detailing Brush Dusting Brush, Soft Bristles Car Interior Cleaning Tool for Dashboard Interior, Exterior, Skylight, Leather, Dust Brush Without Cap",
-      "brand": "Amrules",
-      "price_egp": 42.69,
-      "currency": "EGP",
-      "rating": 3.4,
-      "reviews": 1965,
-      "availability": "In Stock",
-      "bsr": [
-        {
-          "rank": 3,
-          "category": "Automotive"
-        },
-        {
-          "rank": 1,
-          "category": "Automotive Brushes"
-        }
-      ],
-      "reviews_list": [
-        {
-          "review_id": "R2MM8BUK9ND9K",
-          "rating": 5.0,
-          "title": "صغيرين",
-          "body": "ممتاز بس عيبهم انهم صغيرين",
-          "author": null,
-          "date": "Reviewed in Egypt on 22 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1R0ANAO6ZH3DF",
-          "rating": 1.0,
-          "title": "عاديه",
-          "body": "صغيره جدا ومش زي الفيديو والصور في الشعر بتاعها علي  الحقيقه اخف كتير من الصوره و متستهالش ٥ج للفرش",
-          "author": null,
-          "date": "Reviewed in Egypt on 16 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R2JSV07L3SVAOY",
-          "rating": 3.0,
-          "title": "صغير قد لعبه صغيره في ايد بيبي",
-          "body": "هي بتنضف لكن حجمها صغير اوي اوي بجد يعني قولت ممكن الكومنتس بتافور لكن فعلا حجمها صغير قد مثل لعب في ايد بيبي صعب استخدمها للسيارة الافضل ليها تليفون او لاب توب اي شي صغير مش زي تكييف العربي واسع",
-          "author": null,
-          "date": "Reviewed in Egypt on 19 September 2026",
-          "verified": true,
-          "helpful": 3,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R3BACGSHCD91GX",
-          "rating": 4.0,
-          "title": "زي الوصف",
-          "body": "الحجم صغير بس جودتها عاليه",
-          "author": null,
-          "date": "Reviewed in Egypt on 14 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R2L5YDTTOI27X4",
-          "rating": 5.0,
-          "title": "فرشاه",
-          "body": "جميله عمليه بس هي جحمها صغير قد المكعب ناعمه جدا وصلت بجراب",
-          "author": null,
-          "date": "Reviewed in Egypt on 25 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R3V708I6WB1AOW",
-          "rating": 5.0,
-          "title": "حلوة ومعها جراب يحفظها بعد الاستخدام",
-          "body": "حلوة جدآ وعملية في الأماكن الصغيرة والضيقة وخصوصاً للعربية",
-          "author": null,
-          "date": "Reviewed in Egypt on 11 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1MUUB6JZBAZ95",
-          "rating": 1.0,
-          "title": "لا أنصح به نهائيا",
-          "body": "أولا مكتوب إنهم قطعتين وصلت واحدة فقط ثانيا حجمها صغير جدا جدا في طول ولاعة مثلا .. لا أنصح بشرائه",
-          "author": null,
-          "date": "Reviewed in Egypt on 28 September 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1P6VM7DD9GZDD",
-          "rating": 2.0,
-          "title": "يفتقد الغطاء البلاستيك كما في الصورة",
-          "body": "الفرشاة جميلة و لكن تم الاستلام بدون الغطاء البلاستيك، المنتج لايطاق الصورة في هذه النقطة",
-          "author": null,
-          "date": "Reviewed in Egypt on 30 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        }
-      ],
-      "material": null,
-      "manufacturer": "‎Amrules",
-      "color": null,
-      "number_of_items": null,
-      "item_weight_raw": "‎13.6 g",
-      "item_weight_kg": 0.0136,
-      "item_dims_raw": "‎9.65 x 5.08 x 1.02 cm; 13.61 g",
-      "item_dims_cm": {
-        "l": 9.65,
-        "w": 5.08,
-        "h": 1.02
-      },
-      "image_count": 7,
-      "feature_bullet_count": 6,
-      "offer_count": 10
-    },
-    "B0DMF1DHF3": {
-      "asin": "B0DMF1DHF3",
-      "title": "Car Windshield Cleaning Degreasing Cleaning Window Rainproof Cleaning Car Glass Cleaning Brush 120ml Car Windshield Cleaner Liquid Hydrophobic Coating for Car Glass Car Cleaning Accessories",
-      "brand": "SELLERFLOR",
-      "price_egp": 28.0,
-      "currency": "EGP",
-      "rating": 2.9,
-      "reviews": 378,
-      "availability": "In Stock",
-      "bsr": [
-        {
-          "rank": 7,
-          "category": "Automotive"
-        },
-        {
-          "rank": 2,
-          "category": "Automotive Window Care"
-        }
-      ],
-      "reviews_list": [
-        {
-          "review_id": "R2PWBCG3UHUZXU",
-          "rating": 1.0,
-          "title": "سيئه",
-          "body": "سيئه للغايه لا انصح بشرائها",
-          "author": null,
-          "date": "Reviewed in Egypt on 18 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R2M1UZT35UWK1",
-          "rating": 5.0,
-          "title": "الجودة عالية",
-          "body": "الجودة عالية جداً شكراً امازون....",
-          "author": null,
-          "date": "Reviewed in Egypt on 20 October 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1VZW2L2SXJ1D",
-          "rating": 3.0,
-          "title": "هى مش فرشاه دي اسفنج",
-          "body": "مش احسن حاجه بس كويسه إلى حد ما",
-          "author": null,
-          "date": "Reviewed in Egypt on 11 October 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R37700XHNMHP08",
-          "rating": 1.0,
-          "title": "منتج سيء جدا",
-          "body": "منتج سيء للغاية ومبيعملش حاجة وجاي بايظ وبينقط وبوظ الكرتونه",
-          "author": null,
-          "date": "Reviewed in Egypt on 21 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1X2SCRSF2JOAK",
-          "rating": 5.0,
-          "title": "تمام",
-          "body": "اوك",
-          "author": null,
-          "date": "Reviewed in Egypt on 4 October 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R3DYBVLVGNXE50",
-          "rating": 2.0,
-          "title": "ليس جيد",
-          "body": "ليس عمليا",
-          "author": null,
-          "date": "Reviewed in Egypt on 13 October 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1KG50C7OTUJQ4",
-          "rating": 4.0,
-          "title": "تحت التجربه",
-          "body": "تحت التجربه",
-          "author": null,
-          "date": "Reviewed in Egypt on 9 September 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R3SFR6FRGFDVA0",
-          "rating": 3.0,
-          "title": "معقوله",
-          "body": "فتحها و قفلها صعب مش سلس يجب استخدام فوطه بعدها او مساحه زجاج لا تستخدم لوحدها فقط يوجد بداخلها سائل وتضغط عليها تنزل السائل وتبل المكان يجب التنشيف بعدها",
-          "author": null,
-          "date": "Reviewed in Egypt on 25 March 2026",
-          "verified": true,
-          "helpful": 4,
-          "lang": "ar"
-        }
-      ],
-      "material": "Eco-Friendly",
-      "manufacturer": "SELLERFLOR",
-      "color": null,
-      "number_of_items": 1,
-      "item_weight_raw": "120 Milligrams",
-      "item_weight_kg": 0.00012,
-      "item_dims_raw": null,
-      "item_dims_cm": null,
-      "image_count": 7,
-      "feature_bullet_count": 5,
-      "offer_count": 8
-    },
-    "B0H8LNT7J9": {
-      "asin": "B0H8LNT7J9",
-      "title": "Di Pelle™ Car Trunk Organizer 48L, Heavy Duty Oxford Fabric Boot Storage Bag with Velcro Lid, 4 Outer Pockets, Collapsible, Anti-Slip Straps, Carry Handles,(Black, M)",
-      "brand": "Dipelle",
-      "price_egp": 473.0,
-      "currency": "EGP",
-      "rating": 4.6,
-      "reviews": 46,
-      "availability": "In Stock",
-      "bsr": [],
-      "reviews_list": [],
-      "material": null,
-      "manufacturer": null,
-      "color": null,
-      "number_of_items": null,
-      "item_weight_raw": null,
-      "item_weight_kg": null,
-      "item_dims_raw": null,
-      "item_dims_cm": null,
-      "image_count": 7,
-      "feature_bullet_count": 10,
-      "offer_count": 2
-    },
     "B0DH8JZ2Z4": {
       "asin": "B0DH8JZ2Z4",
       "title": "Anker USB-C to USB-C 2.0 cable (3ft/0.9m), High Durability Type C Braided Charging Cable Compatible with All Android Devices And More, Black, 18 Months Warranty",
@@ -637,132 +121,281 @@
       "item_dims_cm": null,
       "image_count": 6,
       "feature_bullet_count": 3,
-      "offer_count": 7
+      "offer_count": 7,
+      "offers": []
     },
-    "B0DC5F7P3N": {
-      "asin": "B0DC5F7P3N",
-      "title": "Capixy Lashes Treatment Serum 10Ml",
-      "brand": "Capixy",
-      "price_egp": 275.0,
+    "B0C6FKFHVB": {
+      "asin": "B0C6FKFHVB",
+      "title": "LeRoy microfiber cleaning cloths, multi-colored, 20.1 x 20.1 cm, pack of 20, low-lint, quick-drying, and super absorbent.",
+      "brand": "Luiruey",
+      "price_egp": 62.72,
       "currency": "EGP",
-      "rating": 4.2,
-      "reviews": 827,
+      "rating": 3.9,
+      "reviews": 2766,
       "availability": "In Stock",
       "bsr": [
         {
           "rank": 1,
-          "category": "Beauty"
+          "category": "Home & Kitchen"
         },
         {
           "rank": 1,
-          "category": "Eyelash Treatments"
+          "category": "Reuseable Cleaning Cloths"
         }
       ],
       "reviews_list": [
         {
-          "review_id": "R3FUFYJ629ZGIH",
+          "review_id": "R1CBTVPYBNQDIS",
           "rating": 5.0,
-          "title": "Great",
-          "body": "Actually works and grew my lashes after a month.",
+          "title": "جت لون مختلف بس عموما هي ممتازه",
+          "body": "طالبه البينك و جت الخضرا اتضايقت لان كل لون بسعر وانا طالبه حاجه و جتلي حاجه فمتدققوش في اللون بقي بس عموما مرجعتهاش مش مهم بسيطه هي كخامه ممتازه ممتازه ممتازه بتنضف جدا و بتشرب السوايل و كمان لما بتتغسل بتنضف بسهوله",
           "author": null,
-          "date": "Reviewed in Egypt on 16 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "en"
-        },
-        {
-          "review_id": "R1HFZRLU0MH07S",
-          "rating": 5.0,
-          "title": "منتج اصلي",
-          "body": "منتج اصلي وجارى التجربة",
-          "author": null,
-          "date": "Reviewed in Egypt on 15 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1QNI1PLEVTN8C",
-          "rating": 4.0,
-          "title": ".",
-          "body": "حلو جدا وبيملي فراغات الحواجب",
-          "author": null,
-          "date": "Reviewed in Egypt on 21 November 2026",
-          "verified": true,
-          "helpful": 1,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1I4PZHLDMSEFQ",
-          "rating": 5.0,
-          "title": "اصلي",
-          "body": "شغاله",
-          "author": null,
-          "date": "Reviewed in Egypt on 30 November 2026",
-          "verified": true,
-          "helpful": 0,
-          "lang": "ar"
-        },
-        {
-          "review_id": "R1W4CW143YNGYN",
-          "rating": 3.0,
-          "title": "Not very effective",
-          "body": "Not effective for either the brows or the lashes. Nothing is growing or getting stronger.",
-          "author": null,
-          "date": "Reviewed in Egypt on 11 October 2026",
-          "verified": true,
-          "helpful": 5,
-          "lang": "en"
-        },
-        {
-          "review_id": "R1P9G04AWXADA6",
-          "rating": 5.0,
-          "title": "جميله انصح بالتجربه",
-          "body": "بقالي اسبوع بستعمله وحاسه فيه فرق",
-          "author": null,
-          "date": "Reviewed in Egypt on 16 October 2026",
+          "date": "Reviewed in Egypt on 19 November 2026",
           "verified": true,
           "helpful": 3,
           "lang": "ar"
         },
         {
-          "review_id": "R3I238P0QMX17T",
+          "review_id": "R3W3TL46G9JHF4",
           "rating": 5.0,
-          "title": "كويس",
-          "body": "لسه معرفش النتيجه بس المنتج اصلي",
+          "title": "ممتاز",
+          "body": "مفيد جدا",
           "author": null,
-          "date": "Reviewed in Egypt on 20 November 2026",
+          "date": "Reviewed in Egypt on 26 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1TIMS1JCJTTW",
+          "rating": 1.0,
+          "title": "مفيش أمانه",
+          "body": "لون وحش جدا غير الصوره والعلبه وصلت مفسوخه ولما اتأكدت من عدد الفوط لقيتها ناقصه فوطتين وحاولت اعمل استبدال لكن المتاح ارجاع فقط كمان الكواليتي بتاعتها تقليد مش الاصليه عشان عندي الاصليه وقارنت بينهم فرق كبير رغم الاتنين نفس السعر",
+          "author": null,
+          "date": "Reviewed in Egypt on 30 November 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R3R7LTFTH85DMY",
+          "rating": 4.0,
+          "title": "تقييم ايجابي",
+          "body": "حلوه جدا بس حجمها صغير جدا",
+          "author": null,
+          "date": "Reviewed in Egypt on 25 September 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R39U0H7PIWAFVD",
+          "rating": 5.0,
+          "title": "Amazing",
+          "body": "Even though it small; it absorbs tons of water",
+          "author": null,
+          "date": "Reviewed in Egypt on 25 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "en"
+        },
+        {
+          "review_id": "R33AISAH8TCD5R",
+          "rating": 3.0,
+          "title": "عادي وخامة عادية مش اوي عالسعر الغالي دا",
+          "body": "كويس وخامته حلو بس غالي سعره ميستاهلش اكتر من ٢٠ جنيه خامة عادية",
+          "author": null,
+          "date": "Reviewed in Egypt on 7 November 2026",
           "verified": true,
           "helpful": 2,
           "lang": "ar"
         },
         {
-          "review_id": "R28TMNVII4PBJP",
-          "rating": 1.0,
-          "title": "حرفيا زيرو تأثير مبيعملش اي حاجه غير أن بيسبب تهيج لجفن العين",
-          "body": "زفت",
+          "review_id": "R23VPFS6MJBPF4",
+          "rating": 5.0,
+          "title": "صغيرة وحلوة",
+          "body": "صغيرة أد كف الايد لكن حلوة اوووي اوووي ف التنضيف وبتتغسل وتستخدم مرات كتيرة",
           "author": null,
-          "date": "Reviewed in Egypt on 5 October 2026",
+          "date": "Reviewed in Egypt on 27 November 2026",
           "verified": true,
-          "helpful": 1,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1GURS6MSJQ4UP",
+          "rating": 5.0,
+          "title": "حلوين اوي",
+          "body": "تحفخ تحفه وصلي لون لبني بس حلوين اوي وسعرهم حلو",
+          "author": null,
+          "date": "Reviewed in Egypt on 2 December 2026",
+          "verified": true,
+          "helpful": 0,
           "lang": "ar"
         }
       ],
-      "material": "Prostaglandin-Free: (Does NOT cause eyelid darkening or change iris color). Paraben-Free. Sulfate-Free. Synthetic Fragrance-Free. Cruelty-Free.",
-      "manufacturer": "Majestic biopharma",
+      "material": "glass",
+      "manufacturer": "LVSHUN",
       "color": "Multicolor",
-      "number_of_items": 1,
-      "item_weight_raw": "10 Grams",
-      "item_weight_kg": 0.01,
-      "item_dims_raw": "50 x 100 x 50 millimeters",
+      "number_of_items": 20,
+      "item_weight_raw": null,
+      "item_weight_kg": null,
+      "item_dims_raw": "20.1L x 20.1W centimeters",
       "item_dims_cm": {
-        "l": 5.0,
-        "w": 10.0,
-        "h": 5.0
+        "l": 20.1,
+        "w": 20.1,
+        "h": 0.0
       },
-      "image_count": 1,
+      "image_count": 7,
       "feature_bullet_count": 3,
       "offer_count": 22
+    },
+    "B0CDHKJM39": {
+      "asin": "B0CDHKJM39",
+      "title": "REZNOR 12 Colors Air Dry Magic Clay, Soft & Light DIY Clay with Sculpting Tools, Animal Decoration Accessories, Kids Art Crafts Best Gift for Boys & Girls Age 3-12 Year Old, Pack of 12",
+      "brand": "Reznor",
+      "price_egp": 29.0,
+      "currency": "EGP",
+      "rating": 4.0,
+      "reviews": 861,
+      "availability": "In Stock",
+      "bsr": [],
+      "reviews_list": [],
+      "material": null,
+      "manufacturer": null,
+      "color": null,
+      "number_of_items": null,
+      "item_weight_raw": null,
+      "item_weight_kg": null,
+      "item_dims_raw": null,
+      "item_dims_cm": null,
+      "image_count": 2,
+      "feature_bullet_count": 1,
+      "offer_count": 10
+    },
+    "B0BF58XZR5": {
+      "asin": "B0BF58XZR5",
+      "title": "Pampers Premium EXTRA CARE Taped Diapers, Size 5, 11-25 kg, with Lotion with Aloe Vera, Saving Pack, 68 Baby Diapers",
+      "brand": "Pampers",
+      "price_egp": 499.99,
+      "currency": "EGP",
+      "rating": 4.4,
+      "reviews": 4356,
+      "availability": "In Stock",
+      "bsr": [
+        {
+          "rank": 1,
+          "category": "Baby Products"
+        },
+        {
+          "rank": 1,
+          "category": "Disposable Baby Diapers"
+        }
+      ],
+      "reviews_list": [
+        {
+          "review_id": "RBX8R26Q4L09G",
+          "rating": 5.0,
+          "title": "ممتاز",
+          "body": "ممتاز جدا و اصلي وافضل حاجة لبشرة البيبي و سعره ممتاز على امازون",
+          "author": null,
+          "date": "Reviewed in Egypt on 14 November 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R3J6FXNKM7Z0G9",
+          "rating": 5.0,
+          "title": "ممتاز",
+          "body": "ممتاز",
+          "author": null,
+          "date": "Reviewed in Egypt on 28 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R20YUWAOVJTDP5",
+          "rating": 5.0,
+          "title": "جميل جدااا❤",
+          "body": "حميل جدا والباكت جي نضيف  الأصلي ومتغلف حلو والهديه جميله جداا",
+          "author": null,
+          "date": "Reviewed in Egypt on 22 November 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "RPMT32XBVNW9D",
+          "rating": 5.0,
+          "title": "حلو جدا",
+          "body": "جميل",
+          "author": null,
+          "date": "Reviewed in Egypt on 9 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R1ZDD1T61XQLG9",
+          "rating": 1.0,
+          "title": "ريحته نفاذه جدا",
+          "body": "اشتريت حفاضات Pampers Premium Care من أمازون، والمنتج له رائحة كيميائية قوية تشبه مسحوق الغسيل، حتى قبل فتح العبوة. قارنتها بنفس المنتج من الصيدلية، ووجدت أن عبوة الصيدلية ليس لها أي رائحة. المنتجين صنع مصر، لكن تاريخ الإنتاج ورقم LOT مختلفان. أرجو التحقق من سلامة المنتج ومصدره، واستبداله أو رد المبلغ",
+          "author": null,
+          "date": "Reviewed in Egypt on 11 November 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R2IW0F7D6N7CAG",
+          "rating": 5.0,
+          "title": "انصح به",
+          "body": "كويسين",
+          "author": null,
+          "date": "Reviewed in Egypt on 19 November 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R3S042T70LKNQF",
+          "rating": 4.0,
+          "title": ".",
+          "body": "كويسة و بتشيل كتير يعني تكفي ليلة كاملة بس بتخلي جلد البيبي مبلول دايما و احيانا بتسرب كيكي لو متغيرتش ف ساعتها",
+          "author": null,
+          "date": "Reviewed in Egypt on 26 October 2026",
+          "verified": true,
+          "helpful": 1,
+          "lang": "ar"
+        },
+        {
+          "review_id": "R38QG0DTAJIJ9C",
+          "rating": 5.0,
+          "title": "ممتاز",
+          "body": "فوق الممتاز، رائع جدا، ولطيف على بشره البيبي لا يسبب أدنى مشاكل، أنصح به",
+          "author": null,
+          "date": "Reviewed in Egypt on 2 December 2026",
+          "verified": true,
+          "helpful": 0,
+          "lang": "ar"
+        }
+      ],
+      "material": "Cotton",
+      "manufacturer": "Pampers",
+      "color": "Light teal",
+      "number_of_items": 1,
+      "item_weight_raw": "1899.58 Grams",
+      "item_weight_kg": 1.8996,
+      "item_dims_raw": "28.1 x 11.8 x 43.1 centimeters",
+      "item_dims_cm": {
+        "l": 28.1,
+        "w": 11.8,
+        "h": 43.1
+      },
+      "image_count": 7,
+      "feature_bullet_count": 5,
+      "offer_count": 6
     }
   }
 }
