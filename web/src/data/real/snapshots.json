@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T18:31:07.275157+00:00",
+  "updated_at": "2026-12-09T21:04:04.034203+00:00",
   "keep_days": 120,
   "snapshots": {
     "B0CPC8JMCW": [
@@ -861,12 +861,6 @@
     ],
     "B0DRDPSKQH": [
       {
-        "date": "2026-06-14",
-        "rank": 3,
-        "price": 99.0,
-        "category": "electronics"
-      },
-      {
         "date": "2026-06-15",
         "rank": 2,
         "price": 99.0,
@@ -1577,6 +1571,12 @@
       {
         "date": "2026-12-08",
         "rank": 11,
+        "price": 100.0,
+        "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 12,
         "price": 100.0,
         "category": "electronics"
       }
@@ -2283,15 +2283,15 @@
         "rank": 1,
         "price": 59.0,
         "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 3,
+        "price": 59.0,
+        "category": "electronics"
       }
     ],
     "B0DRDQZBC5": [
-      {
-        "date": "2026-06-14",
-        "rank": 7,
-        "price": 99.0,
-        "category": "electronics"
-      },
       {
         "date": "2026-06-15",
         "rank": 8,
@@ -3005,6 +3005,12 @@
         "rank": 5,
         "price": 100.0,
         "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
+        "price": 100.0,
+        "category": "electronics"
       }
     ],
     "B0D9W85D2N": [
@@ -3094,12 +3100,6 @@
       }
     ],
     "B08D11MN1M": [
-      {
-        "date": "2026-06-11",
-        "rank": 7,
-        "price": 100.0,
-        "category": "electronics"
-      },
       {
         "date": "2026-06-12",
         "rank": 7,
@@ -3813,15 +3813,15 @@
         "rank": 7,
         "price": 106.0,
         "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
+        "price": 105.5,
+        "category": "electronics"
       }
     ],
     "B0BYD5H31D": [
-      {
-        "date": "2026-06-08",
-        "rank": 7,
-        "price": 117.0,
-        "category": "electronics"
-      },
       {
         "date": "2026-06-09",
         "rank": 8,
@@ -4532,6 +4532,12 @@
       },
       {
         "date": "2026-12-08",
+        "rank": 10,
+        "price": 115.0,
+        "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
         "rank": 10,
         "price": 115.0,
         "category": "electronics"
@@ -5371,6 +5377,12 @@
         "rank": 8,
         "price": 255.0,
         "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 8,
+        "price": 260.0,
+        "category": "electronics"
       }
     ],
     "B07XLML2YS": [
@@ -6128,6 +6140,12 @@
         "date": "2026-12-08",
         "rank": 3,
         "price": 77.0,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 3,
+        "price": 71.0,
         "category": "beauty"
       }
     ],
@@ -7489,6 +7507,12 @@
       {
         "date": "2026-12-08",
         "rank": 11,
+        "price": 30.9,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
         "price": 30.9,
         "category": "beauty"
       }
@@ -9197,6 +9221,12 @@
         "rank": 4,
         "price": 57.0,
         "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": 57.0,
+        "category": "beauty"
       }
     ],
     "B0976FWQDX": [
@@ -9251,6 +9281,12 @@
       {
         "date": "2026-12-08",
         "rank": 8,
+        "price": 166.0,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
         "price": 166.0,
         "category": "beauty"
       }
@@ -9548,6 +9584,12 @@
         "date": "2026-12-08",
         "rank": 7,
         "price": 386.58,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 10,
+        "price": 398.42,
         "category": "beauty"
       }
     ],
@@ -10258,12 +10300,6 @@
       }
     ],
     "B08P5MP4YC": [
-      {
-        "date": "2026-06-15",
-        "rank": 3,
-        "price": 122.95,
-        "category": "home"
-      },
       {
         "date": "2026-06-16",
         "rank": 3,
@@ -10977,6 +11013,12 @@
         "rank": 2,
         "price": 120.0,
         "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 4,
+        "price": 120.0,
+        "category": "home"
       }
     ],
     "B0B9KWZGG8": [
@@ -11653,6 +11695,12 @@
         "rank": 12,
         "price": 124.74,
         "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 15,
+        "price": 123.99,
+        "category": "home"
       }
     ],
     "B09H6LZR7Y": [
@@ -12007,6 +12055,12 @@
       {
         "date": "2026-12-08",
         "rank": 3,
+        "price": 19.86,
+        "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 1,
         "price": 19.86,
         "category": "home"
       }
@@ -13755,6 +13809,12 @@
         "rank": 1,
         "price": 73.75,
         "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 3,
+        "price": 62.72,
+        "category": "home"
       }
     ],
     "B0B1N5SZSV": [
@@ -14248,6 +14308,12 @@
         "date": "2026-12-08",
         "rank": 8,
         "price": 85.3,
+        "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
+        "price": 90.14,
         "category": "home"
       }
     ],
@@ -15531,15 +15597,15 @@
         "rank": 2,
         "price": 445.0,
         "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 3,
+        "price": 445.0,
+        "category": "fashion"
       }
     ],
     "B0C2CYJWY2": [
-      {
-        "date": "2026-06-17",
-        "rank": 2,
-        "price": 19.0,
-        "category": "fashion"
-      },
       {
         "date": "2026-06-18",
         "rank": 2,
@@ -16250,6 +16316,12 @@
       },
       {
         "date": "2026-12-08",
+        "rank": 1,
+        "price": 17.31,
+        "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
         "rank": 1,
         "price": 17.31,
         "category": "fashion"
@@ -18619,6 +18691,12 @@
         "rank": 4,
         "price": 169.0,
         "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
+        "price": 169.0,
+        "category": "fashion"
       }
     ],
     "B0GDS42Q14": [
@@ -19036,12 +19114,6 @@
       }
     ],
     "B0DFLKYMG6": [
-      {
-        "date": "2026-06-14",
-        "rank": 1,
-        "price": 125.0,
-        "category": "toys"
-      },
       {
         "date": "2026-06-15",
         "rank": 1,
@@ -19755,15 +19827,15 @@
         "rank": 3,
         "price": 93.0,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 3,
+        "price": 103.33,
+        "category": "toys"
       }
     ],
     "B094D42LRN": [
-      {
-        "date": "2026-06-11",
-        "rank": 2,
-        "price": 76.5,
-        "category": "toys"
-      },
       {
         "date": "2026-06-12",
         "rank": 2,
@@ -20477,15 +20549,15 @@
         "rank": 2,
         "price": 90.0,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": 90.0,
+        "category": "toys"
       }
     ],
     "B0CDHKJM39": [
-      {
-        "date": "2026-06-11",
-        "rank": 3,
-        "price": 41.0,
-        "category": "toys"
-      },
       {
         "date": "2026-06-12",
         "rank": 3,
@@ -21198,6 +21270,12 @@
         "date": "2026-12-08",
         "rank": 1,
         "price": 29.0,
+        "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 1,
+        "price": 59.0,
         "category": "toys"
       }
     ],
@@ -22491,6 +22569,12 @@
         "rank": 12,
         "price": 88.0,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 12,
+        "price": 88.0,
+        "category": "toys"
       }
     ],
     "B091CZJK32": [
@@ -23153,6 +23237,12 @@
         "rank": 11,
         "price": 92.34,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 10,
+        "price": 85.0,
+        "category": "toys"
       }
     ],
     "B0DRTPG4VN": [
@@ -23516,6 +23606,12 @@
         "date": "2026-12-08",
         "rank": 7,
         "price": 66.88,
+        "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 14,
+        "price": 67.37,
         "category": "toys"
       }
     ],
@@ -25671,6 +25767,12 @@
         "rank": 4,
         "price": 55.99,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": 55.99,
+        "category": "grocery"
       }
     ],
     "B01392JGNM": [
@@ -26389,6 +26491,12 @@
         "rank": 10,
         "price": 252.99,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 10,
+        "price": 261.0,
+        "category": "grocery"
       }
     ],
     "B00FFE8TDG": [
@@ -27050,6 +27158,12 @@
         "date": "2026-12-08",
         "rank": 1,
         "price": 34.95,
+        "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": 39.99,
         "category": "grocery"
       }
     ],
@@ -27815,12 +27929,6 @@
     ],
     "B07PDTP1TP": [
       {
-        "date": "2026-06-10",
-        "rank": 15,
-        "price": null,
-        "category": "grocery"
-      },
-      {
         "date": "2026-06-11",
         "rank": 13,
         "price": 250.0,
@@ -28531,6 +28639,12 @@
       {
         "date": "2026-12-08",
         "rank": 12,
+        "price": null,
+        "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
         "price": null,
         "category": "grocery"
       }
@@ -29503,6 +29617,12 @@
         "rank": 3,
         "price": null,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 3,
+        "price": null,
+        "category": "grocery"
       }
     ],
     "B00UJO9UEY": [
@@ -30233,6 +30353,12 @@
         "rank": 2,
         "price": null,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": null,
+        "category": "baby"
       }
     ],
     "B07FPJTGSY": [
@@ -30634,12 +30760,6 @@
       }
     ],
     "B09KK8QP4L": [
-      {
-        "date": "2026-06-12",
-        "rank": 4,
-        "price": 48.5,
-        "category": "baby"
-      },
       {
         "date": "2026-06-14",
         "rank": 6,
@@ -31353,6 +31473,12 @@
         "rank": 5,
         "price": 53.95,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
+        "price": 53.95,
+        "category": "baby"
       }
     ],
     "B07F3QHP22": [
@@ -31887,6 +32013,12 @@
       {
         "date": "2026-12-08",
         "rank": 8,
+        "price": null,
+        "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 10,
         "price": null,
         "category": "baby"
       }
@@ -33287,6 +33419,12 @@
         "rank": 6,
         "price": 459.99,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 5,
+        "price": 459.99,
+        "category": "baby"
       }
     ],
     "B07F3M8CZ2": [
@@ -33643,15 +33781,15 @@
         "rank": 15,
         "price": 108.99,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 14,
+        "price": 119.38,
+        "category": "baby"
       }
     ],
     "B0BL3YYSVG": [
-      {
-        "date": "2026-06-10",
-        "rank": 11,
-        "price": 100.0,
-        "category": "baby"
-      },
       {
         "date": "2026-06-11",
         "rank": 9,
@@ -34365,15 +34503,15 @@
         "rank": 11,
         "price": 97.7,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
+        "price": 92.11,
+        "category": "baby"
       }
     ],
     "B0BH51J7YP": [
-      {
-        "date": "2026-06-12",
-        "rank": 14,
-        "price": 699.99,
-        "category": "baby"
-      },
       {
         "date": "2026-06-14",
         "rank": 3,
@@ -35086,6 +35224,12 @@
         "date": "2026-12-08",
         "rank": 10,
         "price": 491.86,
+        "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": null,
         "category": "baby"
       }
     ],
@@ -36531,6 +36675,12 @@
         "rank": 1,
         "price": 165.01,
         "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 1,
+        "price": 165.0,
+        "category": "health"
       }
     ],
     "B0D49ZSBFV": [
@@ -37687,6 +37837,12 @@
         "rank": 2,
         "price": 119.0,
         "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": 119.0,
+        "category": "health"
       }
     ],
     "B0DR8H372W": [
@@ -38364,6 +38520,12 @@
       },
       {
         "date": "2026-12-08",
+        "rank": 8,
+        "price": 262.95,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
         "rank": 8,
         "price": 262.95,
         "category": "health"
@@ -39133,6 +39295,12 @@
         "rank": 12,
         "price": 61.83,
         "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 11,
+        "price": 61.83,
+        "category": "health"
       }
     ],
     "B08YNPFM71": [
@@ -39775,6 +39943,12 @@
         "rank": 6,
         "price": 124.96,
         "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 5,
+        "price": 124.96,
+        "category": "health"
       }
     ],
     "B0CR1FR4CT": [
@@ -40177,6 +40351,12 @@
       {
         "date": "2026-12-08",
         "rank": 14,
+        "price": 94.3,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 15,
         "price": 94.3,
         "category": "health"
       }
@@ -40844,6 +41024,12 @@
       },
       {
         "date": "2026-12-08",
+        "rank": 10,
+        "price": 53.5,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
         "rank": 10,
         "price": 53.5,
         "category": "health"
@@ -41607,6 +41793,12 @@
         "rank": 9,
         "price": 140.0,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
+        "price": 140.0,
+        "category": "baby"
       }
     ],
     "B08F7H8P96": [
@@ -41902,12 +42094,6 @@
       }
     ],
     "B09NRNLTZV": [
-      {
-        "date": "2026-06-12",
-        "rank": 2,
-        "price": 80.0,
-        "category": "automotive"
-      },
       {
         "date": "2026-06-14",
         "rank": 2,
@@ -42621,15 +42807,15 @@
         "rank": 1,
         "price": 59.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 1,
+        "price": 59.0,
+        "category": "automotive"
       }
     ],
     "B0BGPLGQKQ": [
-      {
-        "date": "2026-06-12",
-        "rank": 3,
-        "price": 61.0,
-        "category": "automotive"
-      },
       {
         "date": "2026-06-14",
         "rank": 3,
@@ -43342,6 +43528,12 @@
         "date": "2026-12-08",
         "rank": 4,
         "price": 63.75,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 4,
+        "price": 64.0,
         "category": "automotive"
       }
     ],
@@ -44069,12 +44261,6 @@
     ],
     "B0CXPDG6KV": [
       {
-        "date": "2026-06-12",
-        "rank": 5,
-        "price": 59.0,
-        "category": "automotive"
-      },
-      {
         "date": "2026-06-14",
         "rank": 4,
         "price": 59.0,
@@ -44787,6 +44973,12 @@
         "rank": 3,
         "price": 44.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 3,
+        "price": 44.0,
+        "category": "automotive"
       }
     ],
     "B096L5ZB2L": [
@@ -45441,6 +45633,12 @@
       {
         "date": "2026-12-08",
         "rank": 2,
+        "price": 47.0,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
         "price": 47.0,
         "category": "automotive"
       }
@@ -46925,6 +47123,12 @@
         "rank": 25,
         "price": null,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 30,
+        "price": null,
+        "category": "automotive"
       }
     ],
     "B08ZXWZ7D1": [
@@ -47733,15 +47937,15 @@
         "rank": 10,
         "price": 18.17,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 12,
+        "price": 18.17,
+        "category": "automotive"
       }
     ],
     "B0DMF1DHF3": [
-      {
-        "date": "2026-06-12",
-        "rank": 16,
-        "price": 39.0,
-        "category": "automotive"
-      },
       {
         "date": "2026-06-14",
         "rank": 16,
@@ -48455,6 +48659,12 @@
         "rank": 7,
         "price": 28.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": 44.0,
+        "category": "automotive"
       }
     ],
     "B0CCY38RGC": [
@@ -48557,6 +48767,12 @@
       {
         "date": "2026-12-08",
         "rank": 13,
+        "price": 92.0,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 14,
         "price": 92.0,
         "category": "health"
       }
@@ -49907,6 +50123,12 @@
         "rank": 15,
         "price": 1490.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 11,
+        "price": 1490.0,
+        "category": "automotive"
       }
     ],
     "B0CLD3RNMG": [
@@ -50478,12 +50700,6 @@
       }
     ],
     "B0CCXZ8NXN": [
-      {
-        "date": "2026-06-12",
-        "rank": 18,
-        "price": 93.0,
-        "category": "automotive"
-      },
       {
         "date": "2026-06-14",
         "rank": 15,
@@ -51195,6 +51411,12 @@
       {
         "date": "2026-12-08",
         "rank": 6,
+        "price": 93.0,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 5,
         "price": 93.0,
         "category": "automotive"
       }
@@ -51951,12 +52173,6 @@
     ],
     "B08WJNDTZZ": [
       {
-        "date": "2026-06-11",
-        "rank": 15,
-        "price": 65.95,
-        "category": "automotive"
-      },
-      {
         "date": "2026-06-12",
         "rank": 15,
         "price": 65.95,
@@ -52667,6 +52883,12 @@
       {
         "date": "2026-12-08",
         "rank": 8,
+        "price": 74.0,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
         "price": 74.0,
         "category": "automotive"
       }
@@ -54123,6 +54345,12 @@
         "rank": 5,
         "price": 79.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": 71.25,
+        "category": "automotive"
       }
     ],
     "B09NCVS7V4": [
@@ -54797,6 +55025,12 @@
         "rank": 14,
         "price": 94.5,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 16,
+        "price": 89.5,
+        "category": "automotive"
       }
     ],
     "B0DCTMX6N4": [
@@ -54971,6 +55205,12 @@
       {
         "date": "2026-12-08",
         "rank": 30,
+        "price": 369.0,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 22,
         "price": 369.0,
         "category": "automotive"
       }
@@ -55331,6 +55571,12 @@
         "rank": 18,
         "price": 75.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 18,
+        "price": 75.0,
+        "category": "automotive"
       }
     ],
     "B0FSTHYSFR": [
@@ -55652,6 +55898,12 @@
         "date": "2026-09-15",
         "rank": 15,
         "price": 147.0,
+        "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
+        "price": 149.0,
         "category": "electronics"
       }
     ],
@@ -56847,6 +57099,12 @@
         "rank": 14,
         "price": 94.0,
         "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 14,
+        "price": 92.0,
+        "category": "home"
       }
     ],
     "B0CH5G9WFB": [
@@ -57896,6 +58154,12 @@
         "date": "2026-12-08",
         "rank": 6,
         "price": 39.25,
+        "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 5,
+        "price": 35.5,
         "category": "grocery"
       }
     ],
@@ -60713,6 +60977,12 @@
       {
         "date": "2026-12-08",
         "rank": 21,
+        "price": 84.0,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 23,
         "price": 84.0,
         "category": "automotive"
       }
@@ -64523,6 +64793,12 @@
         "rank": 1,
         "price": 499.99,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 1,
+        "price": 650.75,
+        "category": "baby"
       }
     ],
     "B0GCX7L6Y3": [
@@ -65151,6 +65427,12 @@
         "rank": 15,
         "price": 248.0,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 15,
+        "price": 228.95,
+        "category": "baby"
       }
     ],
     "B0CH5GKY6S": [
@@ -65427,6 +65709,12 @@
       {
         "date": "2026-12-08",
         "rank": 15,
+        "price": 229.0,
+        "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 11,
         "price": 229.0,
         "category": "fashion"
       }
@@ -66873,6 +67161,12 @@
         "rank": 19,
         "price": 109.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 27,
+        "price": 109.0,
+        "category": "automotive"
       }
     ],
     "B0D6BPY3SC": [
@@ -67699,6 +67993,12 @@
         "rank": 10,
         "price": 148.45,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
+        "price": 148.45,
+        "category": "toys"
       }
     ],
     "B0FTXSNHWJ": [
@@ -68337,6 +68637,12 @@
         "rank": 7,
         "price": 450.0,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 8,
+        "price": 450.0,
+        "category": "baby"
       }
     ],
     "B0DLL3ZYDR": [
@@ -68691,6 +68997,12 @@
       {
         "date": "2026-12-08",
         "rank": 5,
+        "price": null,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 12,
         "price": null,
         "category": "beauty"
       }
@@ -69493,6 +69805,12 @@
         "rank": 6,
         "price": 279.0,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": 315.0,
+        "category": "toys"
       }
     ],
     "B004X0XLFO": [
@@ -69959,6 +70277,12 @@
         "rank": 3,
         "price": null,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 3,
+        "price": null,
+        "category": "baby"
       }
     ],
     "B0BH54DRZP": [
@@ -70409,6 +70733,12 @@
       {
         "date": "2026-12-08",
         "rank": 13,
+        "price": 449.99,
+        "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 12,
         "price": 449.99,
         "category": "baby"
       }
@@ -71541,6 +71871,12 @@
         "rank": 11,
         "price": 295.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 14,
+        "price": 295.0,
+        "category": "automotive"
       }
     ],
     "B09JSG21L6": [
@@ -71751,6 +72087,12 @@
       {
         "date": "2026-12-08",
         "rank": 17,
+        "price": 129.85,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 19,
         "price": 129.85,
         "category": "automotive"
       }
@@ -72637,6 +72979,12 @@
         "rank": 7,
         "price": 80.1,
         "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
+        "price": 79.0,
+        "category": "health"
       }
     ],
     "B0BVZYZYX5": [
@@ -73139,6 +73487,12 @@
       {
         "date": "2026-12-08",
         "rank": 12,
+        "price": 1199.0,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 28,
         "price": 1199.0,
         "category": "automotive"
       }
@@ -73927,6 +74281,12 @@
         "rank": 6,
         "price": 63.35,
         "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 5,
+        "price": 63.35,
+        "category": "electronics"
       }
     ],
     "B0FQF9QTMC": [
@@ -74277,6 +74637,12 @@
         "rank": 6,
         "price": 57.0,
         "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 5,
+        "price": 57.0,
+        "category": "beauty"
       }
     ],
     "B0FKHGKKD2": [
@@ -74468,6 +74834,12 @@
       },
       {
         "date": "2026-12-08",
+        "rank": 1,
+        "price": 82.99,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
         "rank": 1,
         "price": 82.99,
         "category": "beauty"
@@ -74992,6 +75364,12 @@
         "date": "2026-12-08",
         "rank": 6,
         "price": 56.92,
+        "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 8,
+        "price": 70.0,
         "category": "home"
       }
     ],
@@ -76672,6 +77050,12 @@
         "date": "2026-12-08",
         "rank": 4,
         "price": 179.99,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 4,
+        "price": 180.0,
         "category": "health"
       }
     ],
@@ -79817,6 +80201,12 @@
         "rank": 7,
         "price": 31.0,
         "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 10,
+        "price": 34.5,
+        "category": "home"
       }
     ],
     "B0GDHJ7PP5": [
@@ -80498,6 +80888,12 @@
       },
       {
         "date": "2026-12-08",
+        "rank": 11,
+        "price": 14.99,
+        "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
         "rank": 11,
         "price": 14.99,
         "category": "grocery"
@@ -81537,6 +81933,12 @@
         "rank": 15,
         "price": 40.95,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 15,
+        "price": 39.0,
+        "category": "grocery"
       }
     ],
     "B08WJJMDB6": [
@@ -82251,6 +82653,12 @@
         "rank": 2,
         "price": 447.25,
         "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": 449.95,
+        "category": "health"
       }
     ],
     "B076THR61J": [
@@ -82755,6 +83163,12 @@
       {
         "date": "2026-12-08",
         "rank": 11,
+        "price": 17.88,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 12,
         "price": 17.88,
         "category": "health"
       }
@@ -83271,6 +83685,12 @@
       {
         "date": "2026-12-08",
         "rank": 10,
+        "price": 60.0,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 11,
         "price": 60.0,
         "category": "beauty"
       }
@@ -83921,6 +84341,12 @@
       {
         "date": "2026-12-08",
         "rank": 5,
+        "price": 130.0,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
         "price": 130.0,
         "category": "health"
       }
@@ -87205,6 +87631,12 @@
         "rank": 5,
         "price": 127.0,
         "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
+        "price": 126.25,
+        "category": "fashion"
       }
     ],
     "B0FM8GW1PM": [
@@ -87706,6 +88138,12 @@
       },
       {
         "date": "2026-12-08",
+        "rank": 3,
+        "price": 274.95,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
         "rank": 3,
         "price": 274.95,
         "category": "health"
@@ -88937,6 +89375,12 @@
         "rank": 4,
         "price": 43.94,
         "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 5,
+        "price": 43.94,
+        "category": "home"
       }
     ],
     "B0BYXPL4N7": [
@@ -90155,6 +90599,12 @@
         "rank": 10,
         "price": 149.99,
         "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 8,
+        "price": 165.0,
+        "category": "beauty"
       }
     ],
     "B0BN8FC6V1": [
@@ -91009,6 +91459,12 @@
       {
         "date": "2026-12-08",
         "rank": 14,
+        "price": 63.0,
+        "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 8,
         "price": 63.0,
         "category": "toys"
       }
@@ -92279,6 +92735,12 @@
         "rank": 9,
         "price": 291.0,
         "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": 291.0,
+        "category": "beauty"
       }
     ],
     "B012AIQOFY": [
@@ -93331,6 +93793,12 @@
         "rank": 7,
         "price": 50.63,
         "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
+        "price": 48.0,
+        "category": "fashion"
       }
     ],
     "B091D8L9YZ": [
@@ -93909,6 +94377,12 @@
       {
         "date": "2026-12-08",
         "rank": 12,
+        "price": null,
+        "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 11,
         "price": null,
         "category": "baby"
       }
@@ -95379,6 +95853,12 @@
         "rank": 4,
         "price": 92.0,
         "category": "baby"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 4,
+        "price": 92.0,
+        "category": "baby"
       }
     ],
     "B07RVLMGQ9": [
@@ -96302,6 +96782,12 @@
         "date": "2026-12-08",
         "rank": 3,
         "price": 160.68,
+        "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": 168.26,
         "category": "electronics"
       }
     ],
@@ -97388,6 +97874,12 @@
       },
       {
         "date": "2026-12-08",
+        "rank": 5,
+        "price": 89.0,
+        "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
         "rank": 5,
         "price": 89.0,
         "category": "toys"
@@ -99937,6 +100429,12 @@
         "rank": 13,
         "price": 53.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 10,
+        "price": 53.0,
+        "category": "automotive"
       }
     ],
     "B0CXDQWYQP": [
@@ -100553,6 +101051,12 @@
         "rank": 9,
         "price": 75.0,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 14,
+        "price": 79.0,
+        "category": "grocery"
       }
     ],
     "B0HCNG2459": [
@@ -100887,6 +101391,12 @@
       {
         "date": "2026-12-08",
         "rank": 9,
+        "price": 473.0,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
         "price": 473.0,
         "category": "automotive"
       }
@@ -102041,6 +102551,12 @@
         "rank": 4,
         "price": 32.0,
         "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 4,
+        "price": 32.0,
+        "category": "electronics"
       }
     ],
     "B08WJL2CJV": [
@@ -102721,6 +103237,12 @@
         "rank": 10,
         "price": 105.0,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
+        "price": 102.5,
+        "category": "toys"
       }
     ],
     "B018J40GSY": [
@@ -103012,6 +103534,12 @@
         "date": "2026-12-08",
         "rank": 2,
         "price": 1699.0,
+        "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 1,
+        "price": 1698.43,
         "category": "electronics"
       }
     ],
@@ -104843,6 +105371,12 @@
         "rank": 4,
         "price": 94.0,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 4,
+        "price": 94.0,
+        "category": "toys"
       }
     ],
     "B07HGZSNW3": [
@@ -105647,6 +106181,12 @@
       {
         "date": "2026-12-08",
         "rank": 10,
+        "price": 18.09,
+        "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
         "price": 18.09,
         "category": "home"
       }
@@ -107469,6 +108009,12 @@
         "rank": 14,
         "price": null,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 12,
+        "price": null,
+        "category": "grocery"
       }
     ],
     "B09637DX1H": [
@@ -108253,6 +108799,12 @@
         "rank": 29,
         "price": 71.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 15,
+        "price": 75.0,
+        "category": "automotive"
       }
     ],
     "B0BPTGPQ1Z": [
@@ -108520,6 +109072,12 @@
         "date": "2026-12-08",
         "rank": 11,
         "price": 75.75,
+        "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
+        "price": 81.0,
         "category": "home"
       }
     ],
@@ -109553,6 +110111,12 @@
         "rank": 7,
         "price": null,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 8,
+        "price": null,
+        "category": "grocery"
       }
     ],
     "B01JF49GJ2": [
@@ -110018,6 +110582,12 @@
         "date": "2026-11-24",
         "rank": 13,
         "price": null,
+        "category": "health"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
+        "price": 98.0,
         "category": "health"
       }
     ],
@@ -110863,6 +111433,12 @@
         "rank": 9,
         "price": 49.0,
         "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": 47.0,
+        "category": "electronics"
       }
     ],
     "B0DC5F7P3N": [
@@ -110983,6 +111559,12 @@
       {
         "date": "2026-12-08",
         "rank": 2,
+        "price": 275.0,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 4,
         "price": 275.0,
         "category": "beauty"
       }
@@ -111145,6 +111727,12 @@
         "rank": 5,
         "price": 29.78,
         "category": "home"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": 29.78,
+        "category": "home"
       }
     ],
     "B0BRY4M5NM": [
@@ -111274,6 +111862,12 @@
         "date": "2026-11-06",
         "rank": 5,
         "price": 36.63,
+        "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 13,
+        "price": 40.91,
         "category": "beauty"
       }
     ],
@@ -112103,6 +112697,12 @@
         "rank": 14,
         "price": 89.0,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 11,
+        "price": 98.19,
+        "category": "toys"
       }
     ],
     "B09P8GM8GJ": [
@@ -112279,6 +112879,12 @@
       {
         "date": "2026-12-08",
         "rank": 16,
+        "price": 256.5,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 8,
         "price": 256.5,
         "category": "automotive"
       }
@@ -112531,6 +113137,12 @@
       {
         "date": "2026-12-08",
         "rank": 8,
+        "price": null,
+        "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 4,
         "price": null,
         "category": "grocery"
       }
@@ -113283,6 +113895,12 @@
         "rank": 15,
         "price": 274.55,
         "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 15,
+        "price": 276.42,
+        "category": "toys"
       }
     ],
     "B0DX2HG69P": [
@@ -113775,6 +114393,12 @@
         "rank": 27,
         "price": 217.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 26,
+        "price": 217.0,
+        "category": "automotive"
       }
     ],
     "B0FZV8QYYW": [
@@ -113782,6 +114406,12 @@
         "date": "2026-12-05",
         "rank": 9,
         "price": 98.0,
+        "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 14,
+        "price": 79.0,
         "category": "electronics"
       }
     ],
@@ -113808,6 +114438,12 @@
         "date": "2026-12-08",
         "rank": 12,
         "price": 149.0,
+        "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 15,
+        "price": 150.0,
         "category": "electronics"
       }
     ],
@@ -113873,6 +114509,12 @@
         "rank": 7,
         "price": 499.0,
         "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 10,
+        "price": 499.0,
+        "category": "fashion"
       }
     ],
     "B0BG694XPK": [
@@ -113914,6 +114556,12 @@
         "date": "2026-12-08",
         "rank": 9,
         "price": 99.0,
+        "category": "toys"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
+        "price": 98.0,
         "category": "toys"
       }
     ],
@@ -113965,6 +114613,12 @@
         "rank": 13,
         "price": 160.0,
         "category": "beauty"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 14,
+        "price": 160.0,
+        "category": "beauty"
       }
     ],
     "B08WJN86SB": [
@@ -114013,6 +114667,12 @@
         "rank": 2,
         "price": null,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 1,
+        "price": null,
+        "category": "grocery"
       }
     ],
     "B0FB9H4K78": [
@@ -114033,6 +114693,12 @@
         "rank": 5,
         "price": null,
         "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 6,
+        "price": null,
+        "category": "grocery"
       }
     ],
     "B0D5X3X9R4": [
@@ -114051,6 +114717,12 @@
       {
         "date": "2026-12-08",
         "rank": 15,
+        "price": null,
+        "category": "grocery"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 9,
         "price": null,
         "category": "grocery"
       }
@@ -114087,6 +114759,12 @@
         "rank": 23,
         "price": 110.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 21,
+        "price": 110.0,
+        "category": "automotive"
       }
     ],
     "B0D22ZBCXP": [
@@ -114099,6 +114777,12 @@
       {
         "date": "2026-12-08",
         "rank": 24,
+        "price": 58.7,
+        "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 20,
         "price": 58.7,
         "category": "automotive"
       }
@@ -114115,6 +114799,12 @@
         "rank": 28,
         "price": 85.0,
         "category": "automotive"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 25,
+        "price": 85.0,
+        "category": "automotive"
       }
     ],
     "B0CPC8TF59": [
@@ -114128,6 +114818,12 @@
         "date": "2026-12-08",
         "rank": 14,
         "price": 765.6,
+        "category": "electronics"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 11,
+        "price": 937.9,
         "category": "electronics"
       }
     ],
@@ -114185,6 +114881,12 @@
         "rank": 7,
         "price": 112.0,
         "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": 112.0,
+        "category": "fashion"
       }
     ],
     "B0CRPQJCNJ": [
@@ -114227,6 +114929,12 @@
         "rank": 14,
         "price": 401.33,
         "category": "fashion"
+      },
+      {
+        "date": "2026-12-09",
+        "rank": 15,
+        "price": 401.33,
+        "category": "fashion"
       }
     ],
     "B0B9S7Q2WY": [
@@ -114241,6 +114949,110 @@
         "rank": 15,
         "price": null,
         "category": "health"
+      }
+    ],
+    "B0HN57NFZK": [
+      {
+        "date": "2026-12-09",
+        "rank": 17,
+        "price": 70.58,
+        "category": "automotive"
+      }
+    ],
+    "B091CZYCR7": [
+      {
+        "date": "2026-12-09",
+        "rank": 24,
+        "price": 143.0,
+        "category": "automotive"
+      }
+    ],
+    "B01C5EESUG": [
+      {
+        "date": "2026-12-09",
+        "rank": 29,
+        "price": 185.25,
+        "category": "automotive"
+      }
+    ],
+    "B0BYT7W8GX": [
+      {
+        "date": "2026-12-09",
+        "rank": 15,
+        "price": 59.95,
+        "category": "beauty"
+      }
+    ],
+    "B088Y1FL3Q": [
+      {
+        "date": "2026-12-09",
+        "rank": 7,
+        "price": 230.0,
+        "category": "home"
+      }
+    ],
+    "B0BS1K37D1": [
+      {
+        "date": "2026-12-09",
+        "rank": 11,
+        "price": 249.0,
+        "category": "home"
+      }
+    ],
+    "B0DQ5N493R": [
+      {
+        "date": "2026-12-09",
+        "rank": 12,
+        "price": 321.0,
+        "category": "home"
+      }
+    ],
+    "B0DL68NB5C": [
+      {
+        "date": "2026-12-09",
+        "rank": 2,
+        "price": 152.1,
+        "category": "fashion"
+      }
+    ],
+    "B0BG66K8K5": [
+      {
+        "date": "2026-12-09",
+        "rank": 4,
+        "price": 545.0,
+        "category": "fashion"
+      }
+    ],
+    "B0CR9FP6YC": [
+      {
+        "date": "2026-12-09",
+        "rank": 5,
+        "price": 89.99,
+        "category": "fashion"
+      }
+    ],
+    "B07WSCSMR1": [
+      {
+        "date": "2026-12-09",
+        "rank": 8,
+        "price": 285.0,
+        "category": "fashion"
+      }
+    ],
+    "B09QGXG6YX": [
+      {
+        "date": "2026-12-09",
+        "rank": 12,
+        "price": 208.0,
+        "category": "fashion"
+      }
+    ],
+    "B0GC6SKWCC": [
+      {
+        "date": "2026-12-09",
+        "rank": 14,
+        "price": 198.99,
+        "category": "fashion"
       }
     ]
   }
