@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-09T21:19:43.373167+00:00",
+  "scraped_at": "2026-12-10T22:48:54.977236+00:00",
   "source": "amazon_eg_autocomplete (completion.amazon.co.uk) + google_trends",
   "signal": "autocomplete_prominence_ordinal",
   "keywords": [
@@ -200,7 +200,7 @@
       "appearances": 1
     },
     {
-      "query": "babyliss",
+      "query": "baby toys",
       "lang": "en",
       "demandScore": 92,
       "trend": "flat",
