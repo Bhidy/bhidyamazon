@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T02:21:22.613039+00:00",
+  "scraped_at": "2026-12-16T17:16:14.234113+00:00",
   "source": "amazon_eg_autocomplete (completion.amazon.co.uk) + google_trends",
   "signal": "autocomplete_prominence_ordinal",
   "keywords": [
@@ -179,7 +179,7 @@
       "appearances": 1
     },
     {
-      "query": "usb cable extension",
+      "query": "usb cable type c",
       "lang": "en",
       "demandScore": 92,
       "trend": "flat",
@@ -193,7 +193,7 @@
       "appearances": 1
     },
     {
-      "query": "portable bluetooth speaker",
+      "query": "bluetooth speaker with fm radio",
       "lang": "en",
       "demandScore": 92,
       "trend": "flat",
@@ -242,7 +242,7 @@
       "appearances": 1
     },
     {
-      "query": "قلاية هوائية بلاك اند ديكر",
+      "query": "قلاية زيت كهربائية",
       "lang": "ar",
       "demandScore": 92,
       "trend": "flat",
