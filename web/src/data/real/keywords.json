@@ -1,5 +1,5 @@
 {
-  "scraped_at": "2026-12-16T17:16:14.234113+00:00",
+  "scraped_at": "2026-12-17T13:09:34.262750+00:00",
   "source": "amazon_eg_autocomplete (completion.amazon.co.uk) + google_trends",
   "signal": "autocomplete_prominence_ordinal",
   "keywords": [
@@ -179,7 +179,7 @@
       "appearances": 1
     },
     {
-      "query": "usb cable type c",
+      "query": "usb cable extension",
       "lang": "en",
       "demandScore": 92,
       "trend": "flat",
